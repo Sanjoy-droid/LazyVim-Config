@@ -7,6 +7,7 @@ vim.api.nvim_create_autocmd({ "BufReadPost", "BufNewFile" }, {
       "tailwind.config.js",
       "tailwind.config.ts",
       "tailwind.config.mjs",
+      "package.json",
     })
     if root then
       vim.lsp.start({

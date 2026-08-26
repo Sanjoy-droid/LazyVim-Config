@@ -1,7 +1,13 @@
 return {
   "folke/snacks.nvim",
   opts = {
-    image = { enabled = true },
+    image = {
+      enabled = true,
+      doc = {
+        enabled = true,
+        filetypes = { "markdown", "vimwiki", "norg", "typst" }, -- add/remove as needed
+      },
+    },
     dashboard = {
       sections = {
         {
