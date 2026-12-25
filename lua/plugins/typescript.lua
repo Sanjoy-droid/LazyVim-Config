@@ -6,7 +6,7 @@ return {
         vtsls = {
           settings = {
             typescript = {
-              tsserver = { maxTsServerMemory = 1024 },
+              tsserver = { maxTsServerMemory = 2048 },
               suggest = {
                 autoImports = true,
               },
@@ -16,7 +16,7 @@ return {
               },
             },
             javascript = {
-              tsserver = { maxTsServerMemory = 1024 },
+              tsserver = { maxTsServerMemory = 2048 },
               suggest = {
                 autoImports = true,
               },
